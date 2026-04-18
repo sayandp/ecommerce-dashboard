@@ -10,7 +10,7 @@ st.set_page_config(page_title="E-commerce Dashboard", layout="wide")
 # ============================
 # DB
 # ============================
-conn = sqlite3.connect("olist.db")
+conn = sqlite3.connect("data/olist.db")
 
 # ============================
 # LOAD DATA
